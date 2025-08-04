@@ -1,4 +1,4 @@
-# Hi, I'm Mughani Khan 👋
+# Hi, I'm Mughani Ahmed Khan 👋
 
 🎓 **Computer Science Graduate** with a strong interest in building efficient, scalable software systems.  
 💡 I enjoy working on projects that solve real-world problems using code, data, and smart design.
